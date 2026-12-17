@@ -1,13 +1,9 @@
 name: Build Latex document
 
 # Controls when the action will run.
+# Automatic triggers disabled: the PDF is now compiled locally and committed.
+# (Re-enable push/pull_request/create if editing via Overleaf again.)
 on:
-  push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
-  create:
-
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
